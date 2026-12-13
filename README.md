@@ -1,7 +1,4 @@
 - 👋 Hi, I’m @0Fruto
-- 👀 I’m interested in 3D modeling and photography
-- 🌱 I’m currently learning how to comunicate with people
-- 💞️ I’m looking to collaborate on archviz projects
 - 📫 You can reach me in telegram: @aFruta
 
 <!---
